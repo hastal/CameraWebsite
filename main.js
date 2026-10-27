@@ -22,7 +22,7 @@ const cameras = [
         format: "24-70 mm",
         origin: "Japan",
 
-        model: "models/Tamron11.glb"
+        model: "models/67.glb"
     },
 
     {
