@@ -7,14 +7,14 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 /* =========================================================
    CAMERA DATABASE
 
-   ADD NEW MODELS HERE EXACTLY LIKE BEFORE
+   ADD NEW MODELS HERE 
    ========================================================= */
 
 const cameras = [
 
     {
         number: "ARCHIVE No. 001",
-        name: "Tamron 24-70mm f/2.8",
+        name: "ttartisan 27mm f/2.8 lens",
         year: "YEAR · 2012",
 
         manufacturer: "Tamron",
@@ -22,12 +22,12 @@ const cameras = [
         format: "24-70 mm",
         origin: "Japan",
 
-        model: "models/67.glb"
+        model: "models/ttartisan 27mmVII.glb"
     },
 
     {
         number: "ARCHIVE No. 002",
-        name: "blender monkey",
+        name: "taron",
         year: "YEAR · 2026",
 
         manufacturer: "haštálek",
@@ -38,17 +38,19 @@ const cameras = [
         model: "models/Tamron14.glb"
     },
 
+  
+
     {
         number: "ARCHIVE No. 004",
-        name: "CAMERA NAME",
+        name: "shader experiment srgb",
         year: "YEAR · XXXX",
 
-        manufacturer: "MANUFACTURER",
-        type: "CAMERA TYPE",
-        format: "FORMAT",
-        origin: "COUNTRY",
+        manufacturer: "leica",
+        type: "portrait lens",
+        format: "35mm",
+        origin: "germany",
 
-        model: "models/Tamron12.glb"
+        model: "models/town.glb"
     }
 
 ];
